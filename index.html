@@ -1,25 +1,82 @@
-Diplomatic-club-website/
-│
-├── index.html
-├── styles.css
-├── script.js
-│
-├── pages/
-│   ├── about.html
-│   ├── members.html
-│   ├── magazine.html
-│   ├── activities.html
-│   └── contact.html
-│
-├── articles/
-│   ├── morocco/
-│   ├── diplomacy/
-│   ├── geopolitics/
-│   ├── africa/
-│   └── international-relations/
-│
-├── admin/
-│   └── config.yml
-│
-└── assets/
-    └── images/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diplomatic Club</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a class="logo" href="#home">DIPLOMATIC CLUB</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#activities">Activities</a>
+        <a href="#magazine">Magazine</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="eyebrow">DIPLOMACY · DIALOGUE · LEADERSHIP</p>
+      <h1>Connecting Minds.<br>Building Understanding.</h1>
+      <p> A space for students passionate about diplomacy,
+        international relations and global affairs.</p>
+      <a class="button" href="#about">Discover our club</a>
+    </section>
+
+    <section id="about" class="section">
+      <p class="eyebrow">WHO WE ARE</p>
+      <h2>About the Club</h2>
+      <p>
+        The Diplomatic Club brings students together to explore
+        international affairs, develop leadership skills and
+        exchange ideas about the world around us.
+      </p>
+    </section>
+
+    <section id="activities" class="section pale">
+      <p class="eyebrow">LEARN · DISCUSS · CONNECT</p>
+      <h2>Our Activities</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Debates & Discussions</h3>
+          <p>Explore global issues and exchange perspectives.</p>
+        </article>
+        <article class="card">
+          <h3>Workshops</h3>
+          <p>Build communication, negotiation and leadership skills.</p>
+        </article>
+        <article class="card">
+          <h3>Conferences</h3>
+          <p>Engage with ideas and perspectives from around the world.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="magazine" class="section">
+      <p class="eyebrow">IDEAS & PERSPECTIVES</p>
+      <h2>Our Magazine</h2>
+      <p>Discover articles and reflections on diplomacy,
+        geopolitics, Africa and international relations.</p>
+    </section>
+
+    <section id="contact" class="section pale">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Be Part of the Conversation</h2>
+      <p>Interested in joining or collaborating with the club?</p>
+      <a class="button" href="mailto:YOUR-EMAIL@example.com">Contact us</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Diplomatic Club. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
