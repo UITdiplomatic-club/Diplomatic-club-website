@@ -1,11 +1,7 @@
-# Sveltia CMS configuration
-
 backend:
   name: github
   repo: UITdiplomatic-club/Diplomatic-club-website
   branch: main
-  auth_methods:
-    - oauth
 
 media_folder: uploads
 public_folder: /Diplomatic-club-website/uploads
@@ -17,12 +13,10 @@ i18n:
     - fr
     - ar
   default_locale: en
-  initial_locales: all
 
 collections:
   - name: articles
     label: Articles
-    label_singular: Article
     folder: content/articles
     create: true
     extension: md
@@ -40,41 +34,33 @@ collections:
       - name: author
         label: Author
         widget: string
-        i18n: true
+        i18n: duplicate
       - name: date
-        label: Publication date
+        label: Date
         widget: datetime
-        date_format: YYYY-MM-DD
-        time_format: false
         i18n: duplicate
       - name: excerpt
-        label: Short description
+        label: Excerpt
         widget: text
         i18n: true
       - name: body
-        label: Full article
+        label: Full Article
         widget: markdown
         i18n: true
 
   - name: gallery
     label: Gallery
-    label_singular: Photo
     folder: content/gallery
     create: true
     extension: yaml
     format: yaml
     fields:
       - name: title
-        label: Photo title
+        label: Photo Title
         widget: string
       - name: image
-        label: Image
+        label: Photo
         widget: image
       - name: caption
         label: Caption
         widget: text
-      - name: date
-        label: Event date
-        widget: datetime
-        date_format: YYYY-MM-DD
-        time_format: false
