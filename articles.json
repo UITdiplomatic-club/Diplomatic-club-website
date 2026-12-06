@@ -1,11 +1,80 @@
-[
-  {
-    "title": "The Diplomatic Review",
-    "category": "Magazine",
-    "author": "Diplomatic Club Editorial Team",
-    "date": "",
-    "excerpt": "News has more than one reading. Explore analysis, perspectives and student contributions on international affairs.",
-    "url": "",
-    "readTime": ""
-  }
-]
+# Sveltia CMS configuration
+
+backend:
+  name: github
+  repo: UITdiplomatic-club/Diplomatic-club-website
+  branch: main
+  auth_methods:
+    - oauth
+
+media_folder: uploads
+public_folder: /Diplomatic-club-website/uploads
+
+i18n:
+  structure: multiple_folders
+  locales:
+    - en
+    - fr
+    - ar
+  default_locale: en
+  initial_locales: all
+
+collections:
+  - name: articles
+    label: Articles
+    label_singular: Article
+    folder: content/articles
+    create: true
+    extension: md
+    format: frontmatter
+    i18n: true
+    fields:
+      - name: title
+        label: Title
+        widget: string
+        i18n: true
+      - name: category
+        label: Category
+        widget: string
+        i18n: true
+      - name: author
+        label: Author
+        widget: string
+        i18n: true
+      - name: date
+        label: Publication date
+        widget: datetime
+        date_format: YYYY-MM-DD
+        time_format: false
+        i18n: duplicate
+      - name: excerpt
+        label: Short description
+        widget: text
+        i18n: true
+      - name: body
+        label: Full article
+        widget: markdown
+        i18n: true
+
+  - name: gallery
+    label: Gallery
+    label_singular: Photo
+    folder: content/gallery
+    create: true
+    extension: yaml
+    format: yaml
+    fields:
+      - name: title
+        label: Photo title
+        widget: string
+      - name: image
+        label: Image
+        widget: image
+      - name: caption
+        label: Caption
+        widget: text
+      - name: date
+        label: Event date
+        widget: datetime
+        date_format: YYYY-MM-DD
+        time_format: false
