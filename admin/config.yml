@@ -21,18 +21,15 @@ collections:
     label: Articles
     folder: content/articles
     create: true
-    required: false
     extension: md
     format: frontmatter
     i18n: true
-    required: false
     fields:
       - name: title
         label: Title
         widget: string
         i18n: true
         required: false
-        
 
       - name: category
         label: Category
@@ -44,33 +41,30 @@ collections:
         label: Author
         widget: string
         i18n: duplicate
-        
+        required: false
 
       - name: date
         label: Date
         widget: datetime
         i18n: duplicate
-        
+        required: false
 
       - name: excerpt
         label: Excerpt
         widget: text
         i18n: true
         required: false
-        
 
       - name: body
         label: Full Article
         widget: markdown
         i18n: true
         required: false
-        
 
   - name: gallery
     label: Gallery
     folder: content/gallery
     create: true
-    required: false
     extension: yaml
     format: yaml
     fields:
@@ -85,4 +79,3 @@ collections:
       - name: caption
         label: Caption
         widget: text
-
