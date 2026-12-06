@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Douae Bourki",
+    "role": "President & Founder",
+    "photo": "assets/members/douae-bourki.png"
+  },
+  {
+    "name": "Zakaria Qallad",
+    "role": "Vice President",
+    "photo": "assets/members/zakaria-qallad.jpeg"
+  },
+  {
+    "name": "Aya Elkokhe",
+    "role": "Social Media Manager",
+    "photo": "assets/members/aya-elkokhe.jpeg"
+  },
+  {
+    "name": "Khallad Sami",
+    "role": "External Affairs & Communication Manager",
+    "photo": "assets/members/khallad-sami.jpeg"
+  },
+  {
+    "name": "Muhammad Alfatih Panatagama",
+    "role": "Graphic Designer & Events Coordinator",
+    "photo": "assets/members/muhammad-alfatih-panatagama.jpeg"
+  },
+  {
+    "name": "Bureau member",
+    "role": "Position to be added",
+    "photo": "",
+    "pending": true
+  },
+  {
+    "name": "Bureau member",
+    "role": "Position to be added",
+    "photo": "",
+    "pending": true
+  }
+]
