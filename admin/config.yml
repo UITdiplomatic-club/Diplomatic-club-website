@@ -1,3 +1,4 @@
+
 backend:
   name: github
   repo: UITdiplomatic-club/Diplomatic-club-website
@@ -13,6 +14,7 @@ i18n:
     - fr
     - ar
   default_locale: en
+  initial_locales: all
 
 collections:
   - name: articles
@@ -27,26 +29,37 @@ collections:
         label: Title
         widget: string
         i18n: true
+        required: [en]
+
       - name: category
         label: Category
         widget: string
         i18n: true
+        required: [en]
+
       - name: author
         label: Author
         widget: string
         i18n: duplicate
+        required: [en]
+
       - name: date
         label: Date
         widget: datetime
         i18n: duplicate
+        required: [en]
+
       - name: excerpt
         label: Excerpt
         widget: text
         i18n: true
+        required: [en]
+
       - name: body
         label: Full Article
         widget: markdown
         i18n: true
+        required: [en]
 
   - name: gallery
     label: Gallery
@@ -58,9 +71,12 @@ collections:
       - name: title
         label: Photo Title
         widget: string
+
       - name: image
         label: Photo
         widget: image
+
       - name: caption
         label: Caption
         widget: text
+
